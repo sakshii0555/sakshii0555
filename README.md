@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Sakshi Rawat
 
-🎓 Aspiring Software Engineer | CSE Student
+🎓 Aspiring Software Engineer
   
 ---
 
@@ -8,7 +8,6 @@
 - 🌱 Currently learning Data Structures & Algorithms
 - 💡 Interested in Java and Web Development
 - 🚀 Building projects to strengthen problem-solving skills
-- 🎯 Aim: To become a skilled Software Engineer
 
 ---
 
@@ -19,6 +18,9 @@
   </a>
   <a href="mailto:rawat.sakshi2006@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://github.com/sakshii0555">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
 
