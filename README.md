@@ -1,16 +1,53 @@
-## Hi there 👋
+# 👋 Hi, I'm Sakshi Rawat
 
-<!--
-**sakshii0555/sakshii0555** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Engineering Student  
+  
+---
 
-Here are some ideas to get you started:
+## ⭐ About Me
+- 🌱 Currently learning Data Structures & Algorithms
+- 💡 Interested in Java and Web Development
+- 🚀 Building projects to strengthen problem-solving skills
+- 🎯 Aim: To become a skilled Software Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🌐 Socials
+<p align="center">
+  <a href="https://www.linkedin.com/in/sakshi-rawat-a071bb340">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:rawat.sakshi2006@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
+
+
+---
+
+## 💻 Tech Stack
+<p align="center">
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C++-004482?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+</p>
+
+---
+
+## 📊 GitHub Stats
+![Sakshi's GitHub Stats](https://github-readme-stats.vercel.app/api?username=sakshii0555&show_icons=true&theme=radical)
+
+---
+
+## 🔥 GitHub Streak
+![GitHub Streak](https://streak-stats.demolab.com?user=sakshii0555&theme=radical)
+
+---
+
+## 🧠 Most Used Languages
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sakshii0555&layout=compact&theme=radical)
+
+---
+
+✨ *Thanks for visiting my GitHub profile!* ✨
