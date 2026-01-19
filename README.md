@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Sakshi Rawat
 
-🎓 Computer Science Engineering Student  
+🎓 Aspiring Software Engineer | CSE Student
   
 ---
 
