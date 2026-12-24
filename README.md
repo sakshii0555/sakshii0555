@@ -6,7 +6,7 @@
 
 ## ⭐ About Me
 - 🌱 Currently learning Data Structures & Algorithms
-- 💡 Interested in Java and Web Development
+- 💡 Interested in CyberSecurity and Web Development
 - 🚀 Building projects to strengthen problem-solving skills
 
 ---
